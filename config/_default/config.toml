@@ -6,7 +6,7 @@ baseURL = "https://hoducha.com/"
 defaultContentLanguage = "en"
 
 enableRobotsTXT = false
-paginate = 10
+pagination.pagerSize = 10
 summaryLength = 0
 
 [outputs]
