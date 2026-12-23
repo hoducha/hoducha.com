@@ -4,7 +4,6 @@ weight = 1
 
 title = "hoducha"
 # logo = "img/logo.png"
-copyright = "© 2024 Ha Ho"
 
 [params]
   displayName = "EN"

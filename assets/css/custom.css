@@ -522,3 +522,27 @@ body > header {
   width: 12rem;
   height: 12rem;
 }
+
+@media (max-width: 639px) {
+  body > header nav > ul.flex-col {
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+}
+
+article > section.prose > .max-w-prose {
+  font-size: 16px;
+  max-width: 41rem;
+}
+
+.prose hr.essay-break {
+  height: 1em;
+  line-height: 1;
+  margin-block: 2rem;
+  border: 0;
+  text-align: center;
+}
+
+.essay-break::before {
+  content: "• • •";
+}

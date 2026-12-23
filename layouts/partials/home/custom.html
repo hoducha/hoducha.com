@@ -24,13 +24,12 @@
                     class="d-inline-flex align-items-center gap"
                     href="{{ $url | safeURL }}"
                     target="_blank"
-                    aria-label="{{ $name | title }}"
                     rel="me noopener noreferrer"
                     >{{ partial "icon.html" $name }}
                     {{ if eq $name "github" }}
                       GitHub
                     {{ else if eq $name "stack-overflow" }}
-                      StackOverflow
+                      Stack Overflow
                     {{ else if eq $name "linkedin" }}
                       LinkedIn
                     {{ else }}
@@ -44,12 +43,12 @@
         {{ end }}
       </div>
 
-      <div>
-        <div class="mb-3">
-          <img src="https://ghchart.rshah.org/hoducha" alt="Github contributions" />
-        </div>
-        <section>{{ partial "recent-articles.html" . }}</section>
-      </div>
+      <section id="writing" aria-labelledby="writing-title">
+        <h2 id="writing-title" class="text-2xl font-extrabold">{{ (site.GetPage "/posts").Title }}</h2>
+        {{ range (where site.RegularPages "Section" "in" site.Params.mainSections).ByDate.Reverse }}
+          {{ partial "article-link.html" . }}
+        {{ end }}
+      </section>
     </div>
   </div>
 </div>

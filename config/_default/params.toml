@@ -12,7 +12,7 @@ autoSwitchAppearance = true
 enableSearch = false
 enableCodeCopy = false
 
-mainSections = ["blog"]
+mainSections = ["posts"]
 # robots = ""
 
 [header]
@@ -22,13 +22,12 @@ mainSections = ["blog"]
 
 [footer]
   showCopyright = true
-  showThemeAttribution = true
+  showThemeAttribution = false
   showAppearanceSwitcher = false
   showScrollToTop = true
 
 [homepage]
   layout = "custom" # valid options: page, profile, custom
-  showRecent =  true
 
 [article]
   showDate = true
@@ -51,10 +50,10 @@ mainSections = ["blog"]
 
 [list]
   showBreadcrumbs = false
-  showSummary = false
+  showSummary = true
   showTableOfContents = false
   showTaxonomies = false
-  groupByYear = true
+  groupByYear = false
   paginationWidth = 1
 
 [sitemap]

@@ -1,9 +1,8 @@
 ---
 type: blog
 title: "If One Day We Understand Why We Exist"
+summary: "A reflection on intelligence, consciousness, and what makes the experience of being alive worth preserving."
 showTableOfContents: true
-tags:
-categories:
 date: 2026-12-23
 lastMod: 2026-12-23
 ---
@@ -14,7 +13,7 @@ Just as I was about to share that thought, something struck me. AI can write so 
 
 _What follows is an essay written by AI based on our conversation, with a few edits of my own._
 
-• • •
+<hr class="essay-break">
 
 Imagine, for a moment, that intelligence can evolve without consciousness.
 
@@ -82,7 +81,9 @@ But there will be no one left to read those words and long for a day as ordinary
 
 **Because even regret requires someone to feel it.**
 
-• • •
+<hr class="essay-break">
+
+### Afterword
 
 As I reread these words, I found myself thinking about those seven hours.
 
